@@ -10,4 +10,4 @@ digraph G {
 }
 ```
 
-![simple digraph](./SimpleDigraph.svg?sanitize=true)
+![simple digraph](./SimpleDigraph.png)
