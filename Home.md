@@ -9,3 +9,5 @@ digraph G {
   b -> d
 }
 ```
+
+![simple digraph](./SimpleDigraph.svg)
