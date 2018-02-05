@@ -1,5 +1,15 @@
 # Graphviz Cookbook
 
+## References
+
+- [The DOT language](https://graphviz.gitlab.io/_pages/doc/info/lang.html)
+- [Node, Edge and Graph Attributes](https://graphviz.gitlab.io/_pages/doc/info/attrs.html)
+
+All images were generated using
+```
+dot SomeGraph.gv -Tpng -o SomeGraph.png
+```
+
 ## Simple Graph
 
 ```
