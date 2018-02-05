@@ -1,5 +1,3 @@
-# Graphviz Cookbook
-
 ## References
 
 - [The DOT language](https://graphviz.gitlab.io/_pages/doc/info/lang.html)
