@@ -34,7 +34,7 @@ digraph G {
 
 ![simple digraph](./SimpleDigraph.png)
 
-## Draw left to right
+## Left to Right
 
 ```
 digraph G {
@@ -49,3 +49,20 @@ digraph G {
 ```
 
 ![left to right](./LeftToRight.png)
+
+## Same Rank
+
+```
+digraph G {
+  a -> b
+  b -> c
+  b -> d
+
+  subgraph {
+    rank = same
+    b c
+  }
+}
+```
+
+![same rank](./SameRank.png)
