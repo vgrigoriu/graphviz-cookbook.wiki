@@ -66,3 +66,18 @@ digraph G {
 ```
 
 ![same rank](./SameRank.png)
+
+## Labels
+
+```
+digraph G {
+  // labels can use "text" or <a limited subset of HTML>
+  a [ label = <Elisabeth <font color="red">II</font>> ]
+  b [ label = "Philip" ]
+  c [ label = "Charles" ]
+  a -> c [ label = "mother of" ]
+  b -> c [ label = "father of" ]
+}
+```
+
+![labels](./Labels.png)
