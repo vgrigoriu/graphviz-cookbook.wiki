@@ -23,3 +23,19 @@ digraph G {
 ```
 
 ![simple digraph](./SimpleDigraph.png)
+
+## Draw left to right
+
+```
+digraph G {
+  // left to right
+  // other values: TB (top to bottom, default), BT, RL
+  rankdir = LR
+
+  a -> b
+  b -> c
+  b -> d
+}
+```
+
+![left to right](./LeftToRight.png)
