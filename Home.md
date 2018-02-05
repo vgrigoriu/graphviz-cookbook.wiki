@@ -1,6 +1,18 @@
 # Graphviz Cookbook
 
-## simple digraph
+## Simple Graph
+
+```
+graph G {
+  a -- b
+  b -- c
+  b -- d
+}
+```
+
+![simple graph](./SimpleGraph.png)
+
+## Simple Digraph
 
 ```
 digraph G {
