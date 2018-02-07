@@ -2,6 +2,7 @@
 
 - [The DOT language](https://graphviz.gitlab.io/_pages/doc/info/lang.html)
 - [Node, Edge and Graph Attributes](https://graphviz.gitlab.io/_pages/doc/info/attrs.html)
+- [Node Shapes](https://graphviz.gitlab.io/_pages/doc/info/shapes.html)
 - [HTML-Like Labels](https://graphviz.gitlab.io/_pages/doc/info/shapes.html#html)
 
 All images were generated using
@@ -132,3 +133,37 @@ digraph G {
 ```
 
 ![legend](./Legend.png)
+
+## Node Shapes
+
+```
+graph {
+    a [label="box" shape="box"]
+    b [label="polygon" shape="polygon" sides=7]
+    c [label="ellipse" shape="ellipse"]
+    d [label="oval" shape="oval"]
+    e [label="circle" shape="circle"]
+    f [label="point" shape="point"]
+    g [label="egg" shape="egg"]
+    h [label="triangle" shape="triangle"]
+    i [label="plaintext" shape="plaintext"]
+    j [label="plain" shape="plain"]
+    k [label="diamond" shape="diamond"]
+    l [label="trapezium" shape="trapezium"]
+    m [label="parallelogram" shape="parallelogram"]
+    n [label="house" shape="house"]
+    o [label="pentagon" shape="pentagon"]
+    p [label="hexagon" shape="hexagon"]
+    q [label="septagon" shape="septagon"]
+    r [label="octagon" shape="octagon"]
+    s [label="double circle" shape="doublecircle"]
+    t [label="double octagon" shape="doubleoctagon"]
+
+    a -- {b c d e}
+    c -- {f g h}
+    f -- i
+    g -- {j k l}
+    k -- {m n o p}
+    n -- {q r s t}
+}
+```
