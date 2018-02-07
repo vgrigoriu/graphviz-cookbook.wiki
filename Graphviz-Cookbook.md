@@ -2,7 +2,7 @@
 
 - [The DOT language](https://graphviz.gitlab.io/_pages/doc/info/lang.html)
 - [Node, Edge and Graph Attributes](https://graphviz.gitlab.io/_pages/doc/info/attrs.html)
-- [Node Shapes](https://graphviz.gitlab.io/_pages/doc/info/shapes.html)
+- [Node shapes](https://graphviz.gitlab.io/_pages/doc/info/shapes.html) and [source](https://gitlab.com/graphviz/graphviz/blob/master/lib/common/shapes.c#L233)
 - [HTML-Like Labels](https://graphviz.gitlab.io/_pages/doc/info/shapes.html#html)
 
 All images were generated using
@@ -138,7 +138,7 @@ digraph G {
 
 ```
 graph {
-    a [label="box" shape="box"]
+    a [label="box" shape="box"] // or rectangle
     b [label="polygon" shape="polygon" sides=7]
     c [label="ellipse" shape="ellipse"]
     d [label="oval" shape="oval"]
@@ -147,17 +147,33 @@ graph {
     g [label="egg" shape="egg"]
     h [label="triangle" shape="triangle"]
     i [label="plaintext" shape="plaintext"]
-    j [label="plain" shape="plain"]
-    k [label="diamond" shape="diamond"]
-    l [label="trapezium" shape="trapezium"]
-    m [label="parallelogram" shape="parallelogram"]
-    n [label="house" shape="house"]
-    o [label="pentagon" shape="pentagon"]
-    p [label="hexagon" shape="hexagon"]
-    q [label="septagon" shape="septagon"]
-    r [label="octagon" shape="octagon"]
-    s [label="double circle" shape="doublecircle"]
-    t [label="double octagon" shape="doubleoctagon"]
+    j [label="diamond" shape="diamond"]
+    k [label="trapezium" shape="trapezium"]
+    l [label="parallelogram" shape="parallelogram"]
+    m [label="house" shape="house"]
+    n [label="pentagon" shape="pentagon"]
+    o [label="hexagon" shape="hexagon"]
+    p [label="septagon" shape="septagon"]
+    q [label="octagon" shape="octagon"]
+    r [label="double circle" shape="doublecircle"]
+    s [label="double octagon" shape="doubleoctagon"]
+    t [label="triple octagon" shape="tripleoctagon"]
+    u [label="invtriangle" shape="invtriangle"]
+    v [label="invtrapezium" shape="invtrapezium"]
+    w [label="invhouse" shape="invhouse"]
+    x [label="Mdiamond" shape="Mdiamond"]
+    y [label="Msquare" shape="Msquare"]
+    z [label="Mcircle" shape="Mcircle"]
+    aa [label="square" shape="square"]
+    bb [label="star" shape="star"]
+    cc [label="none" shape="none"]
+    dd [label="note" shape="note"]
+    ee [label="tab" shape="tab"]
+    ff [label="folder" shape="folder"]
+    gg [label="cylinder" shape="cylinder"]
+    hh [label="rarrow" shape="rarrow"]
+    ii [label="cds" shape="cds"]
+    jj [label="and may other exotic shapes"]
 
     a -- {b c d e}
     c -- {f g h}
@@ -165,5 +181,13 @@ graph {
     g -- {j k l}
     k -- {m n o p}
     n -- {q r s t}
+    s -- {u v w}
+    v -- {x y z}
+    y -- {aa bb cc}
+    bb -- {dd ee ff}
+    ee -- {gg hh ii}
+    hh -- jj
 }
 ```
+
+![node shapes](./NodeShapes.png)
