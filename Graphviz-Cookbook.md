@@ -71,7 +71,7 @@ digraph G {
 
 ```
 digraph G {
-  // labels can use "text" or <a limited subset of HTML>
+  // labels can use "text" or a limited subset of HTML
   a [ label = <Elisabeth <font color="red">II</font>> ]
   b [ label = "Philip" ]
   c [ label = "Charles" ]
@@ -81,6 +81,25 @@ digraph G {
 ```
 
 ![labels](./Labels.png)
+
+## Force order of nodes
+
+Use `style = invis` to push nodes down ([view](http://magjac.com/graphviz-visual-editor/?dot=digraph%20G%20%7B%0A%20%20%20%20a%20-%3E%20b%20%5Bstyle%3Dinvis%5D%0A%7D)):
+
+```
+digraph G {
+    a -> b [style=invis]
+}
+```
+
+Use `constraint=false` to keep nodes on the same level ([view](http://magjac.com/graphviz-visual-editor/?dot=digraph%20G%20%7B%0A%20%20%20%20a%20-%3E%20%7B%20b%20c%20%7D%0A%20%20%20%20b%20-%3E%20c%20%5Bconstraint%3Dfalse%5D%0A%7D)):
+
+```
+digraph G {
+    a -> { b c }
+    b -> c [constraint=false]
+}
+```
 
 ## Legend
 
@@ -122,7 +141,7 @@ digraph G {
 
   subgraph cluster_legend {
     label = "Legend"
-    // hide labels
+    // hide edges
     edge [ style = "invis" ]
     a_legend ->
     b_legend ->
